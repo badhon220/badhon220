@@ -11,55 +11,55 @@
               font-size="13">C</text>
         <rect x="150" y="68" width="270" height="10"
               rx="5" fill="#30363d"/>
-        <rect x="150" y="68" width="193.58" height="10"
+        <rect x="150" y="68" width="203.56" height="10"
               rx="5" fill="#00ff66"/>
         <text x="460" y="80" fill="#00ff66"
               font-size="12" text-anchor="end">
-              71.7%
+              75.4%
         </text>
         
         <text x="30" y="103" fill="#c9d1d9"
               font-size="13">Rust</text>
         <rect x="150" y="91" width="270" height="10"
               rx="5" fill="#30363d"/>
-        <rect x="150" y="91" width="42.06" height="10"
+        <rect x="150" y="91" width="36.57" height="10"
               rx="5" fill="#00ff66"/>
         <text x="460" y="103" fill="#00ff66"
               font-size="12" text-anchor="end">
-              15.6%
+              13.5%
         </text>
         
         <text x="30" y="126" fill="#c9d1d9"
               font-size="13">HTML</text>
         <rect x="150" y="114" width="270" height="10"
               rx="5" fill="#30363d"/>
-        <rect x="150" y="114" width="10.62" height="10"
+        <rect x="150" y="114" width="9.23" height="10"
               rx="5" fill="#00ff66"/>
         <text x="460" y="126" fill="#00ff66"
               font-size="12" text-anchor="end">
-              3.9%
+              3.4%
         </text>
         
         <text x="30" y="149" fill="#c9d1d9"
               font-size="13">CSS</text>
         <rect x="150" y="137" width="270" height="10"
               rx="5" fill="#30363d"/>
-        <rect x="150" y="137" width="9.61" height="10"
+        <rect x="150" y="137" width="8.35" height="10"
               rx="5" fill="#00ff66"/>
         <text x="460" y="149" fill="#00ff66"
               font-size="12" text-anchor="end">
-              3.6%
+              3.1%
         </text>
         
         <text x="30" y="172" fill="#c9d1d9"
               font-size="13">Python</text>
         <rect x="150" y="160" width="270" height="10"
               rx="5" fill="#30363d"/>
-        <rect x="150" y="160" width="6.25" height="10"
+        <rect x="150" y="160" width="5.44" height="10"
               rx="5" fill="#00ff66"/>
         <text x="460" y="172" fill="#00ff66"
               font-size="12" text-anchor="end">
-              2.3%
+              2.0%
         </text>
         
     </svg>
